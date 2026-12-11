@@ -1,0 +1,26 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FlorataBio — как опубликовать сайт на GitHub</title>
+<style>body{margin:0;background:#07111f;color:#e8eef5;font:300 16px/1.65 Montserrat,"Segoe UI",Arial,sans-serif}main{max-width:860px;margin:0 auto;padding:40px 24px 80px}
+h1{font-weight:300;font-size:34px;margin:6px 0 6px}.k{color:#35e0d0;letter-spacing:.3em;font-size:11px;font-weight:700;text-transform:uppercase}
+.s{display:flex;gap:18px;margin:26px 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}.n{flex:0 0 40px;height:40px;border:1px solid #35e0d0;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#35e0d0;font-size:17px}
+h2{font-weight:600;font-size:18px;margin:4px 0 8px;color:#fff}code,kbd{background:rgba(53,224,208,.12);color:#86f5b0;padding:1px 7px;border-radius:6px;font-size:14px}
+.note{border-left:1px solid #f2c46d;padding:6px 16px;color:#f2c46d;background:rgba(242,196,109,.05);margin:12px 0}a{color:#35e0d0}li{margin:.3em 0}</style></head><body><main>
+<div class="k">FlorataBio · база знаний v1.1</div><h1>Как опубликовать сайт на GitHub — по шагам</h1>
+<p>Аккаунт: <b>EM-from-Pu</b>. Займёт 10–15 минут. Результат — прямая ссылка вида <code>https://em-from-pu.github.io/floratabio-kb/</code>.</p>
+
+<div class="s"><div class="n">1</div><div><h2>Распакуйте архив</h2><p>Распакуйте <code>FlorataBio_KB_v1.1.zip</code> в отдельную папку, например <code>floratabio-kb</code>. Внутри должны лежать <code>index.html</code>, папки <code>assets</code>, <code>data</code>, <code>pages</code>, <code>deck</code>, <code>docs</code>, <code>dataroom</code>.</p></div></div>
+
+<div class="s"><div class="n">2</div><div><h2>Создайте репозиторий</h2><ol><li>На github.com справа вверху нажмите <kbd>+</kbd> → <b>New repository</b>.</li><li>Repository name: <code>floratabio-kb</code>.</li><li>Выберите <b>Public</b> (на бесплатном тарифе сайт публикуется только из публичного репозитория).</li><li>Галочки «Add a README», «.gitignore», «license» — <b>не ставьте</b>.</li><li>Нажмите <b>Create repository</b>.</li></ol></div></div>
+
+<div class="s"><div class="n">3</div><div><h2>Загрузите файлы</h2><ol><li>На странице нового репозитория нажмите ссылку <b>uploading an existing file</b>.</li><li>Откройте распакованную папку, выделите <b>всё её содержимое</b> (не саму папку, а то, что внутри) и перетащите в окно браузера. Подпапки загрузятся вместе со структурой (Chrome, Edge, Safari это поддерживают).</li><li>Дождитесь окончания загрузки (около 30 МБ, 1–3 минуты). Внизу в поле «Commit changes» напишите <code>База знаний v1.1</code> и нажмите <b>Commit changes</b>.</li></ol>
+<div class="note">На Mac файл <code>.nojekyll</code> скрыт и может не перетащиться — это не страшно, сайт работает и без него. Чтобы добавить: <b>Add file → Create new file</b>, имя <code>.nojekyll</code>, пустой, <b>Commit</b>.</div></div></div>
+
+<div class="s"><div class="n">4</div><div><h2>Включите GitHub Pages</h2><ol><li>В репозитории откройте вкладку <b>Settings</b> → слева раздел <b>Pages</b>.</li><li>Source: <b>Deploy from a branch</b>.</li><li>Branch: <b>main</b>, папка <b>/ (root)</b> → <b>Save</b>.</li><li>Через 1–3 минуты вверху этой страницы появится ссылка <b>Your site is live at…</b> — это и есть адрес сайта.</li></ol></div></div>
+
+<div class="s"><div class="n">5</div><div><h2>Проверьте и отправьте ссылку коллегам</h2><p>Откройте ссылку, пройдитесь по меню: главная, P01 «Итоги», страны, «РОСНАНО», «Комната данных». Если страница выглядит без оформления — подождите ещё минуту и обновите с очисткой кэша (<kbd>Ctrl+Shift+R</kbd> / <kbd>Cmd+Shift+R</kbd>).</p></div></div>
+
+<div class="s"><div class="n">6</div><div><h2>Как коллегам править</h2><ul><li><b>Пригласить редакторов:</b> Settings → Collaborators → <b>Add people</b> → GitHub-логин или e-mail коллеги.</li><li><b>Правка страницы:</b> открыть файл в репозитории (например <code>pages/P20_KSA.html</code>) → значок карандаша → внести правку → <b>Commit changes</b>. Сайт обновится сам за 1–2 минуты.</li><li><b>Числа</b> меняются в одном месте — <code>data/facts.js</code>: значение подставится на всех страницах.</li><li><b>Комментарии без правки:</b> вкладка <b>Issues</b> → New issue.</li></ul></div></div>
+
+<div class="s"><div class="n">7</div><div><h2>Как выкладывать новые версии</h2><p><b>Add file → Upload files</b> → перетащите обновлённые файлы с теми же путями — они заменят старые. Можно перетащить всё содержимое новой версии целиком.</p></div></div>
+
+<div class="s"><div class="n">8</div><div><h2>Потом, когда решите закрыть часть</h2><p>Сейчас всё публично, включая внутренние блоки (они скрываются только фильтром) и папку <code>dataroom/</code> с моделью v3.9 и письмом «КАСКАД». Когда определитесь, что закрыть: удалить из репозитория <code>dataroom/</code>, внутренние страницы (P01, P99, docs/) и собрать публичную редакцию — я подготовлю её отдельным архивом.</p></div></div>
+</main></body></html>
